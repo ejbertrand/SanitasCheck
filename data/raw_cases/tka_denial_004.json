@@ -1,0 +1,24 @@
+{
+    "case_id": "TKA-004",
+    "patient_age": 58,
+    "diagnosis": "Severe osteoarthritis associated with varus deformity",
+    "requested_procedure": "Total Knee Arthroplasty",
+    "insurance_company": "Aetna",
+    "denial_reason": "Procedure considered premature",
+    "patient_history": {
+      "pain_duration_months": 18,
+      "pain_severity": "7/10",
+      "functional_limitations": [
+        "Unable to participate in work-related standing activities",
+        "Difficulty ascending and descending stairs"
+      ],
+      "prior_treatments": [
+        "Physical Therapy",
+        "Bracing",
+        "NSAIDs",
+        "Activity Modification"
+      ]
+    },
+    "imaging_findings": "Progressive deformity with severe joint space loss.",
+    "appeal_opportunity": "Demonstrate progression despite appropriate non-operative management."
+}

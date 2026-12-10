@@ -1,0 +1,43 @@
+{
+  "denial_case_id": "KA-DEN-009",
+  "policy": {
+    "source": "Aetna Clinical Policy Bulletin 0660 - Knee Arthroplasty",
+    "policy_section": "I. Medical Necessity, A.1 item 7.b (absolute contraindication)",
+    "policy_effective_date": "2026-10-08"
+  },
+  "patient": {
+    "patient_id": "P-1009",
+    "name": "Carol Ng",
+    "age": 66,
+    "sex": "F",
+    "bmi": 25.6,
+    "member_id": "AET-11847235",
+    "plan": "Aetna PPO"
+  },
+  "provider": {
+    "npi": "9012345678",
+    "name": "Dr. David Kowalski, MD",
+    "specialty": "Orthopedic Surgery"
+  },
+  "requested_service": {
+    "cpt_code": "27447",
+    "description": "Total knee arthroplasty, right knee",
+    "requested_date": "2026-10-20",
+    "diagnosis_codes": [
+      "M17.11",
+      "Kellgren-Lawrence Grade 3"
+    ]
+  },
+  "denial": {
+    "decision": "Denied - Not Medically Necessary",
+    "denial_date": "2026-10-27",
+    "criterion_failed": "A.1 item 7.b - Absolute contraindication: active skin infection or open wound within the planned surgical site of the knee",
+    "rationale": "Office visit note dated 2026-10-16 documents an active 3 cm erythematous wound with purulent drainage over the anterior right knee within the planned surgical site, consistent with active skin infection. Total joint replacement is considered not medically necessary in persons with this absolute contraindication. Coverage may be reconsidered after documented resolution of the infection.",
+    "clinical_facts": {
+      "wound": "3 cm purulent wound, anterior right knee",
+      "culture": "Staphylococcus aureus",
+      "treatment_started": "Antibiotics 2026-10-17",
+      "infection_status": "Active at time of review"
+    }
+  }
+}

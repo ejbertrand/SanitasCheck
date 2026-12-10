@@ -1,0 +1,42 @@
+{
+  "denial_case_id": "KA-DEN-008",
+  "policy": {
+    "source": "Aetna Clinical Policy Bulletin 0660 - Knee Arthroplasty",
+    "policy_section": "I. Medical Necessity, A.1 item 7.c (absolute contraindication)",
+    "policy_effective_date": "2026-10-08"
+  },
+  "patient": {
+    "patient_id": "P-1008",
+    "name": "Harold Jenkins",
+    "age": 70,
+    "sex": "M",
+    "bmi": 29.3,
+    "member_id": "AET-22154069",
+    "plan": "Aetna Medicare Advantage"
+  },
+  "provider": {
+    "npi": "8901234567",
+    "name": "Dr. Maria Delgado, MD",
+    "specialty": "Orthopedic Surgery"
+  },
+  "requested_service": {
+    "cpt_code": "27447",
+    "description": "Total knee arthroplasty, left knee",
+    "requested_date": "2026-11-02",
+    "diagnosis_codes": [
+      "M17.12",
+      "Kellgren-Lawrence Grade 4"
+    ]
+  },
+  "denial": {
+    "decision": "Denied - Not Medically Necessary",
+    "denial_date": "2026-11-10",
+    "criterion_failed": "A.1 item 7.c - Absolute contraindication: corticosteroid injection into the joint within 12 weeks of the planned arthroplasty",
+    "rationale": "Claims history documents a left knee intra-articular corticosteroid injection (CPT 20610) on 2026-09-25, which is within 12 weeks of the planned 2026-11-02 arthroplasty date. Total joint replacement is considered not medically necessary in persons with this absolute contraindication. Resubmission may be considered once 12 weeks have elapsed since the injection.",
+    "clinical_facts": {
+      "injection_date": "2026-09-25",
+      "weeks_before_planned_surgery": 5.4,
+      "procedure": "Intra-articular corticosteroid injection, left knee (20610)"
+    }
+  }
+}

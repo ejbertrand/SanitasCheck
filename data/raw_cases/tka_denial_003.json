@@ -1,0 +1,24 @@
+{
+    "case_id": "TKA-003",
+    "patient_age": 72,
+    "diagnosis": "End-stage osteoarthritis of the left knee",
+    "requested_procedure": "Total Knee Arthroplasty",
+    "insurance_company": "Aetna",
+    "denial_reason": "Lack of supporting clinical evidence",
+    "patient_history": {
+      "pain_duration_months": 48,
+      "pain_severity": "8/10",
+      "functional_limitations": [
+        "Unable to walk without walker",
+        "Difficulty standing for longer than five minutes",
+        "Dependence on family for household tasks"
+      ],
+      "prior_treatments": [
+        "NSAIDs",
+        "Physical Therapy",
+        "Multiple Corticosteroid Injections"
+      ]
+    },
+    "imaging_findings": "Severe degenerative changes with bone-on-bone contact.",
+    "appeal_opportunity": "Cite orthopedic clinical guidelines supporting TKA for end-stage disease."
+}

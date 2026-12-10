@@ -1,0 +1,42 @@
+{
+  "denial_case_id": "KA-DEN-005",
+  "policy": {
+    "source": "Aetna Clinical Policy Bulletin 0660 - Knee Arthroplasty",
+    "policy_section": "I. Medical Necessity, A.1.d",
+    "policy_effective_date": "2026-10-08"
+  },
+  "patient": {
+    "patient_id": "P-1005",
+    "name": "Rita Sanders",
+    "age": 65,
+    "sex": "F",
+    "bmi": 30.1,
+    "member_id": "AET-55420987",
+    "plan": "Aetna EPO"
+  },
+  "provider": {
+    "npi": "5678901234",
+    "name": "Dr. Vincent Marlowe, MD",
+    "specialty": "Orthopedic Surgery"
+  },
+  "requested_service": {
+    "cpt_code": "27447",
+    "description": "Total knee arthroplasty, right knee",
+    "requested_date": "2026-09-30",
+    "diagnosis_codes": [
+      "M17.11",
+      "Kellgren-Lawrence Grade 3"
+    ]
+  },
+  "denial": {
+    "decision": "Denied - Not Medically Necessary",
+    "denial_date": "2026-10-14",
+    "criterion_failed": "A.1.d - All other reasonable sources of pain have been ruled out, including but not limited to significant pathology in nearby joints and soft tissues",
+    "rationale": "The medical record documents right hip osteoarthritis (M16.11) with positive Patrick/FABER test and groin pain, but no hip imaging, hip injection, or orthopedic evaluation was performed to rule out referred hip pain as a source of the patient's knee symptoms. Criterion A.1.d is not met.",
+    "clinical_facts": {
+      "hip_pathology": "Suspected right hip OA, FABER test positive",
+      "hip_imaging_performed": false,
+      "hip_evaluation": "Not performed"
+    }
+  }
+}

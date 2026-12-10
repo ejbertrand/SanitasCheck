@@ -1,0 +1,42 @@
+{
+  "denial_case_id": "KA-DEN-002",
+  "policy": {
+    "source": "Aetna Clinical Policy Bulletin 0660 - Knee Arthroplasty",
+    "policy_section": "I. Medical Necessity, A.1.b",
+    "policy_effective_date": "2026-10-08"
+  },
+  "patient": {
+    "patient_id": "P-1002",
+    "name": "Marcus Bell",
+    "age": 61,
+    "sex": "M",
+    "bmi": 31.2,
+    "member_id": "AET-77145023",
+    "plan": "Aetna HMO"
+  },
+  "provider": {
+    "npi": "2345678901",
+    "name": "Dr. Priya Raman, MD",
+    "specialty": "Orthopedic Surgery"
+  },
+  "requested_service": {
+    "cpt_code": "27447",
+    "description": "Total knee arthroplasty, left knee",
+    "requested_date": "2026-10-02",
+    "diagnosis_codes": [
+      "M17.12",
+      "Primary osteoarthritis, left knee"
+    ]
+  },
+  "denial": {
+    "decision": "Denied - Not Medically Necessary",
+    "denial_date": "2026-10-16",
+    "criterion_failed": "A.1.b - Limited range of motion, crepitus, or effusion or swelling of knee joint on physical examination",
+    "rationale": "Physical examination of the left knee documents full range of motion (0-135 degrees), no crepitus, and no effusion or swelling on any office visit within the past 12 months. Criterion A.1.b is not met.",
+    "clinical_facts": {
+      "range_of_motion": "0-135 degrees (full)",
+      "crepitus": false,
+      "effusion_or_swelling": false
+    }
+  }
+}

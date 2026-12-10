@@ -1,0 +1,25 @@
+{
+    "case_id": "TKA-002",
+    "patient_age": 61,
+    "diagnosis": "Advanced osteoarthritis of the right knee",
+    "requested_procedure": "Total Knee Arthroplasty",
+    "insurance_company": "Aetna",
+    "denial_reason": "Medical necessity not established",
+    "patient_history": {
+      "pain_duration_months": 36,
+      "pain_severity": "9/10",
+      "functional_limitations": [
+        "Requires cane for ambulation",
+        "Unable to perform grocery shopping independently",
+        "Significant reduction in daily activities"
+      ],
+      "prior_treatments": [
+        "NSAIDs",
+        "Weight loss program",
+        "Physical Therapy",
+        "Hyaluronic Acid Injection"
+      ]
+    },
+    "imaging_findings": "End-stage tricompartmental osteoarthritis.",
+    "appeal_opportunity": "Link imaging, symptoms, and functional impairment to insurer criteria."
+}

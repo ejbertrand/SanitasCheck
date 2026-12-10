@@ -1,0 +1,25 @@
+{
+    "case_id": "TKA-005",
+    "patient_age": 66,
+    "diagnosis": "Severe osteoarthritis of the right knee",
+    "requested_procedure": "Total Knee Arthroplasty",
+    "insurance_company": "Aetna",
+    "denial_reason": "Insufficient evidence of functional impairment",
+    "patient_history": {
+      "pain_duration_months": 30,
+      "pain_severity": "8/10",
+      "functional_limitations": [
+        "Cannot walk more than 100 meters",
+        "Difficulty performing personal care activities",
+        "Unable to exercise due to pain"
+      ],
+      "prior_treatments": [
+        "NSAIDs",
+        "Physical Therapy",
+        "Corticosteroid Injection",
+        "Assistive Walking Device"
+      ]
+    },
+    "imaging_findings": "Advanced osteoarthritis with extensive cartilage loss.",
+    "appeal_opportunity": "Provide detailed functional assessment documentation and physician notes."
+}

@@ -1,0 +1,24 @@
+{
+    "case_id": "TKA-001",
+    "patient_age": 68,
+    "diagnosis": "Severe bilateral knee osteoarthritis",
+    "requested_procedure": "Total Knee Arthroplasty",
+    "insurance_company": "Aetna",
+    "denial_reason": "Insufficient documentation of failed conservative treatment",
+    "patient_history": {
+      "pain_duration_months": 24,
+      "pain_severity": "8/10",
+      "functional_limitations": [
+        "Difficulty walking more than one block",
+        "Unable to climb stairs without assistance",
+        "Frequent interruption of sleep due to pain"
+      ],
+      "prior_treatments": [
+        "NSAIDs",
+        "Physical Therapy",
+        "Corticosteroid Injection"
+      ]
+    },
+    "imaging_findings": "Severe medial compartment joint space narrowing and osteophyte formation.",
+    "appeal_opportunity": "Demonstrate completion and failure of all conservative therapies."
+}

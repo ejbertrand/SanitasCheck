@@ -1,0 +1,9 @@
+{
+  "patient_age": "integer",
+  "diagnosis": "string",
+  "requested_procedure": "string",
+  "denial_reason": "string",
+  "prior_treatments": "array[string]",
+  "functional_limitations": "array[string]",
+  "imaging_findings": "string"
+}

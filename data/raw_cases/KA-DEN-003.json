@@ -1,0 +1,41 @@
+{
+  "denial_case_id": "KA-DEN-003",
+  "policy": {
+    "source": "Aetna Clinical Policy Bulletin 0660 - Knee Arthroplasty",
+    "policy_section": "I. Medical Necessity, A.1.c.i",
+    "policy_effective_date": "2026-10-08"
+  },
+  "patient": {
+    "patient_id": "P-1003",
+    "name": "Elena Torres",
+    "age": 72,
+    "sex": "F",
+    "bmi": 26.8,
+    "member_id": "AET-66209831",
+    "plan": "Aetna Medicare Advantage"
+  },
+  "provider": {
+    "npi": "3456789012",
+    "name": "Dr. Samuel Okafor, MD",
+    "specialty": "Orthopedic Surgery"
+  },
+  "requested_service": {
+    "cpt_code": "27447",
+    "description": "Total knee arthroplasty, right knee",
+    "requested_date": "2026-08-21",
+    "diagnosis_codes": [
+      "M17.11"
+    ]
+  },
+  "denial": {
+    "decision": "Denied - Not Medically Necessary",
+    "denial_date": "2026-09-04",
+    "criterion_failed": "A.1.c.i - Radiographic evidence of moderate/severe osteoarthritis of knee joint (Kellgren-Lawrence Grade 3 or 4)",
+    "rationale": "Weight-bearing radiographs dated 2026-08-15 demonstrate Kellgren-Lawrence Grade 2 (mild) osteoarthritis of the right knee with preserved joint space. No radiographic evidence of moderate or severe disease (Grade 3 or 4) was submitted. Criterion A.1.c.i is not met.",
+    "clinical_facts": {
+      "kellgren_lawrence_grade": 2,
+      "joint_space": "Preserved",
+      "radiograph_date": "2026-08-15"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "denial_case_id": "KA-DEN-004",
+  "policy": {
+    "source": "Aetna Clinical Policy Bulletin 0660 - Knee Arthroplasty",
+    "policy_section": "I. Medical Necessity, A.1.c",
+    "policy_effective_date": "2026-10-08"
+  },
+  "patient": {
+    "patient_id": "P-1004",
+    "name": "George Whitfield",
+    "age": 58,
+    "sex": "M",
+    "bmi": 27.9,
+    "member_id": "AET-90345172",
+    "plan": "Aetna PPO"
+  },
+  "provider": {
+    "npi": "4567890123",
+    "name": "Dr. Karen Doyle, MD",
+    "specialty": "Orthopedic Surgery"
+  },
+  "requested_service": {
+    "cpt_code": "27447",
+    "description": "Total knee arthroplasty, left knee, for suspected avascular necrosis",
+    "requested_date": "2026-10-05",
+    "diagnosis_codes": [
+      "M87.252",
+      "M17.12"
+    ]
+  },
+  "denial": {
+    "decision": "Denied - Not Medically Necessary",
+    "denial_date": "2026-10-19",
+    "criterion_failed": "A.1.c - Member must have radiographic evidence of moderate/severe OA (c.i), avascular necrosis of tibial/femoral condyle (c.ii), or rheumatoid arthritis with joint space narrowing (c.iii)",
+    "rationale": "MRI and radiographs of the left knee show no osteonecrosis of the tibial or femoral condyle, Kellgren-Lawrence Grade 2 osteoarthritis, and no joint space narrowing consistent with inflammatory arthritis. None of the radiographic pathways under A.1.c are supported. Criteria A.1.c.i-iii are not met.",
+    "clinical_facts": {
+      "mri_findings": "No osteonecrosis; no marrow edema pattern of AVN",
+      "kellgren_lawrence_grade": 2,
+      "rheumatoid_serology": "Negative"
+    }
+  }
+}
