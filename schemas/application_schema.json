@@ -1,0 +1,315 @@
+{
+  "case_id": "",
+  "payer": "",
+  "procedure": "",
+  "clinical_facts": [
+    {
+      "adult_member": false,
+      "source": {
+        "document": "",
+        "field": ""
+      }
+    },
+    {
+      "fda_approved_prosthesis": false,
+      "source": {
+        "document": "",
+        "field": ""
+      }
+    },
+    {
+      "pain_present": false,
+      "source": {
+        "document": "",
+        "field": ""
+      }
+    },
+    {
+      "adl_impairment": false,
+      "source": {
+        "document": "",
+        "field": ""
+      }
+    },
+    {
+      "qualifying_etiology_oa_ra_avn_post_traumatic": false,
+      "source": {
+        "document": "",
+        "field": ""
+      }
+    },
+    {
+      "limited_range_of_motion": false,
+      "source": {
+        "document": "",
+        "field": ""
+      }
+    },
+    {
+      "crepitus_present": false,
+      "source": {
+        "document": "",
+        "field": ""
+      }
+    },
+    {
+      "effusion_or_swelling_present": false,
+      "source": {
+        "document": "",
+        "field": ""
+      }
+    },
+    {
+      "imaging_available": false,
+      "source": {
+        "document": "",
+        "field": ""
+      }
+    },
+    {
+      "radiographic_moderate_severe_oa_kl_3_or_4": false,
+      "source": {
+        "document": "",
+        "field": ""
+      }
+    },
+    {
+      "radiographic_avascular_necrosis": false,
+      "source": {
+        "document": "",
+        "field": ""
+      }
+    },
+    {
+      "radiographic_rheumatoid_arthritis_joint_space_narrowing": false,
+      "source": {
+        "document": "",
+        "field": ""
+      }
+    },
+    {
+      "other_pain_sources_ruled_out": false,
+      "source": {
+        "document": "",
+        "field": ""
+      }
+    },
+    {
+      "conservative_therapy_attempted": false,
+      "source": {
+        "document": "",
+        "field": ""
+      }
+    },
+    {
+      "conservative_therapy_12_weeks_completed": false,
+      "source": {
+        "document": "",
+        "field": ""
+      }
+    },
+    {
+      "conservative_therapy_24_weeks_completed": false,
+      "source": {
+        "document": "",
+        "field": ""
+      }
+    },
+    {
+      "conservative_therapy_inappropriate_exception_documented": false,
+      "source": {
+        "document": "",
+        "field": ""
+      }
+    },
+    {
+      "physical_therapy_attempted": false,
+      "source": {
+        "document": "",
+        "field": ""
+      }
+    },
+    {
+      "formal_in_person_pt_at_least_half_duration": false,
+      "source": {
+        "document": "",
+        "field": ""
+      }
+    },
+    {
+      "pt_confirmed_by_notes_or_claims": false,
+      "source": {
+        "document": "",
+        "field": ""
+      }
+    },
+    {
+      "adls_diminished_despite_pt_plan_of_care": false,
+      "source": {
+        "document": "",
+        "field": ""
+      }
+    },
+    {
+      "anti_inflammatory_or_analgesics_attempted": false,
+      "source": {
+        "document": "",
+        "field": ""
+      }
+    },
+    {
+      "flexibility_strengthening_exercises_attempted": false,
+      "source": {
+        "document": "",
+        "field": ""
+      }
+    },
+    {
+      "activity_modification_attempted": false,
+      "source": {
+        "document": "",
+        "field": ""
+      }
+    },
+    {
+      "assistive_device_used": false,
+      "source": {
+        "document": "",
+        "field": ""
+      }
+    },
+    {
+      "therapeutic_injections_attempted": false,
+      "source": {
+        "document": "",
+        "field": ""
+      }
+    },
+    {
+      "failed_previous_osteotomy_with_adl_pain": false,
+      "source": {
+        "document": "",
+        "field": ""
+      }
+    },
+    {
+      "distal_femur_or_proximal_tibia_malunion_with_adl_pain": false,
+      "source": {
+        "document": "",
+        "field": ""
+      }
+    },
+    {
+      "distal_femur_or_proximal_tibia_fracture_or_nonunion": false,
+      "source": {
+        "document": "",
+        "field": ""
+      }
+    },
+    {
+      "knee_or_adjacent_malignancy_by_imaging": false,
+      "source": {
+        "document": "",
+        "field": ""
+      }
+    },
+    {
+      "failed_unicompartmental_replacement_with_adl_pain": false,
+      "source": {
+        "document": "",
+        "field": ""
+      }
+    },
+    {
+      "active_joint_infection_or_systemic_bacteremia": false,
+      "source": {
+        "document": "",
+        "field": ""
+      }
+    },
+    {
+      "active_skin_infection_or_open_wound_at_surgical_site": false,
+      "source": {
+        "document": "",
+        "field": ""
+      }
+    },
+    {
+      "corticosteroid_injection_within_12_weeks": false,
+      "source": {
+        "document": "",
+        "field": ""
+      }
+    },
+    {
+      "severe_vascular_muscular_or_neuromuscular_compromise": false,
+      "source": {
+        "document": "",
+        "field": ""
+      }
+    },
+    {
+      "unmanageable_osseous_abnormality_or_inadequate_bone_stock": false,
+      "source": {
+        "document": "",
+        "field": ""
+      }
+    },
+    {
+      "implant_component_allergy": false,
+      "source": {
+        "document": "",
+        "field": ""
+      }
+    },
+    {
+      "morbid_obesity_bmi_over_40": false,
+      "source": {
+        "document": "",
+        "field": ""
+      }
+    },
+    {
+      "age_under_50": false,
+      "source": {
+        "document": "",
+        "field": ""
+      }
+    },
+    {
+      "all_nonsurgical_options_exhausted": false,
+      "source": {
+        "document": "",
+        "field": ""
+      }
+    },
+    {
+      "significant_comorbidities_present": false,
+      "source": {
+        "document": "",
+        "field": ""
+      }
+    },
+    {
+      "comorbidity_risk_benefit_addressed": false,
+      "source": {
+        "document": "",
+        "field": ""
+      }
+    },
+    {
+      "diabetes_present": false,
+      "source": {
+        "document": "",
+        "field": ""
+      }
+    },
+    {
+      "hba1c_under_8_within_3_months": false,
+      "source": {
+        "document": "",
+        "field": ""
+      }
+    }
+  ]
+}
